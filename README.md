@@ -1,5 +1,4 @@
-// README.md
-/*
+
 # Court Case Management System - Backend
 
 A comprehensive backend API for managing court cases, built with Node.js, Express, and MongoDB.
